@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "3o0nt29WEqcPfGKExw5Qg"
+uri = "file://artifacts/stride/assets/images/icon.png"
+type = "image"
+title = "stride app icon"
